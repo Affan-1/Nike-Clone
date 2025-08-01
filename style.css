@@ -1,0 +1,507 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #fff;
+}
+
+.logo img {
+    width: 80px;
+}
+
+.right ul {
+    display: flex;
+    gap: 26px;
+}
+
+.right ul li {
+    list-style: none;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    height: 30px;
+    width: 150px;
+    border-radius: 18px;
+    padding: 0 10px;
+}
+
+.search img {
+    width: 22px;
+}
+
+.search p {
+    color: #727186;
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+
+.hamburger {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.hamburger img {
+    width: 26px;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+
+
+.images-part {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.img-1,
+.img-2 {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.img-1 img,
+.img-2 img {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.img-1 {
+    position: relative;
+}
+
+.img-1-content {
+    position: absolute;
+    bottom: 40px;
+    left: 20px;
+    color: white;
+    z-index: 1;
+}
+
+.img-1 p {
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nike-button button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.img-2 {
+    position: relative;
+}
+
+.img-2-content {
+    position: absolute;
+    bottom: 40px;
+    left: 20px;
+    color: white;
+    z-index: 1;
+}
+
+.img-2 p {
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.imge-1 img {
+    height: 500px;
+    width: 30%;
+}
+
+.imge-2 img {
+    height: 500px;
+    width: 30%;
+}
+
+.imge-3 img {
+    height: 500px;
+    width: 30%;
+}
+
+.images-section-2 {
+    display: flex;
+    width: 100%;
+    margin: 10px 0px;
+    gap: 10px;
+}
+
+.imge-1,
+.imge-2,
+.imge-3 {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+
+}
+
+.imge-1 img,
+.imge-2 img,
+.imge-3 img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+
+}
+
+.imge-1 {
+    position: relative;
+}
+
+.imge-1-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.golf-button button {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.imge-2 {
+    position: relative;
+}
+
+.imge-2-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.basket-ball-button button {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.imge-3 {
+    position: relative;
+}
+
+.imge-3-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.traning-button button {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.shoes-collection {
+    padding: 0 40px;
+
+}
+
+.shoes p {
+    font-size: 25px;
+    color: black;
+    padding: 20px 0;
+    font-weight: bolder;
+
+}
+
+.shoes-1 {
+    width: 250px;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.shoes-1 img {
+    width: 250px;
+
+}
+
+.shoes-1 p {
+    font-size: 21px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.shoes-2 p {
+    font-size: 21px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.shoes-3 p {
+    font-size: 21px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.shoes-4 p {
+    font-size: 21px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.shoes-5 p {
+    font-size: 21px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.shoes-6 p {
+    font-size: 21px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.shoes-2 {
+    width: 250px;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.shoes-2 img {
+    width: 250px;
+}
+
+.shoes-3 {
+    width: 250px;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.shoes-3 img {
+    width: 250px;
+}
+
+.shoes-4 {
+    width: 250px;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.shoes-4 img {
+    width: 250px;
+}
+
+.shoes-5 {
+    width: 250px;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.shoes-5 img {
+    width: 250px;
+}
+
+.shoes-6 {
+    width: 250px;
+    margin-left: 0;
+    margin-bottom: 10px;
+}
+
+.shoes-6 img {
+    width: 250px;
+}
+
+.shoes-container {
+    display: flex;
+    gap: 20px;
+    overflow: auto;
+    padding-bottom: 20px;
+}
+
+.nike-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+
+}
+
+.nike-logo img {
+    width: 80px;
+}
+
+.bottom-list ul li {
+    list-style: none;
+    color: black;
+    font-size: 17px;
+    font-weight: bold;
+
+}
+
+.bottom-list ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.featured .first-p{
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+.Shoes .first-p{
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+.Clothing .first-p{
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+.Kids .first-p{
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.featured p{
+    color: #7c7c7d;
+    font-size: 17px;
+    font-weight: bold;
+}
+.Shoes p{
+    color: #7c7c7d;
+    font-size: 17px;
+    font-weight: bold;
+}
+.Clothing p{
+    color: #7c7c7d;
+    font-size: 17px;
+    font-weight: bold;
+}
+.Kids p{
+    color: #7c7c7d;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.faqs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 10%;
+}
+
+.bottom-links{
+    display: flex;
+    gap: 30px;
+    margin-top: 80px;
+    margin-left: 40px;
+    margin-bottom: 80px;
+}
+
+@media only screen and (max-width:360px) {
+    nav {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .right {
+        display: none;
+        top: 60px;
+        background-color: white;
+        width: 100%;
+        padding: 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .right ul {
+        gap: 15px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+@media only screen and (max-width:855px) {
+    .images-part {
+        flex-direction: column;
+    }
+}
+
+@media only screen and (max-width:1425px) {
+    .images-section-2 {
+        flex-direction: column;
+    }
+}
+
+@media only screen and (max-width: 1480px) {
+    .shoes-container {
+        flex-wrap: wrap;
+    }
+}
+
+@media only screen and (max-width: 440px) {
+    .bottom-list ul {
+        flex-wrap: wrap;
+    }
+}
+
+@media only screen and (max-width:940px){
+    .faqs{
+        flex-wrap: wrap;
+    }
+}
+
+@media only screen and (max-width:1210px){
+    .bottom-links{
+        flex-wrap: wrap;
+    }
+}
